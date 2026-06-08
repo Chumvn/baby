@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FrameKids · Tự tay thiết kế khung ảnh cho con, miễn phí</title>
+  <meta name="description" content="Chính tay bạn chọn mẫu, gắn ảnh con, gõ lời yêu thương. Hơn 100 mẫu sinh nhật, đầy tháng, kỷ niệm. Tải file miễn phí 100%.">
+  <meta property="og:title" content="FrameKids · Tự tay thiết kế khung ảnh cho con, miễn phí">
+  <meta property="og:description" content="Chính tay bạn chọn mẫu, gắn ảnh con, gõ lời yêu thương. Hơn 100 mẫu sinh nhật, đầy tháng, kỷ niệm. Tải file miễn phí 100%.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖼️</text></svg>">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="logo">
+          <div class="logo-icon">🖼️</div>
+          FrameKids
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="#templates">Mẫu thiết kế</a>
+          <a href="#cach-lam">Cách làm</a>
+          <a href="#san-pham">Sản phẩm</a>
+          <a href="#gia">Bảng giá</a>
+          <a href="#danh-gia">Đánh giá</a>
+        </div>
+        <div class="nav-cta">
+          <a href="#" class="btn btn-primary btn-sm">
+            ✨ Tạo thiết kế
+          </a>
+          <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Hơn 100+ mẫu đang sẵn sàng
+          </div>
+          <h1 class="hero-title">
+            Tự tay thiết kế<br>
+            <span class="gradient-text">khung ảnh cho con</span><br>
+            miễn phí 100%
+          </h1>
+          <p class="hero-desc">
+            Chính tay bạn chọn mẫu, gắn ảnh con, gõ những lời thương yêu. Hàng trăm mẫu sinh nhật, đầy tháng, kỷ niệm sẵn sàng. Thiết kế xong, tải file về máy hoàn toàn miễn phí.
+          </p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary btn-lg">
+              🎨 Tự tay thiết kế cho con
+            </a>
+            <a href="#templates" class="btn btn-outline btn-lg">
+              Xem mẫu →
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">100<span>+</span></div>
+              <div class="stat-label">Mẫu thiết kế</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">5,000<span>+</span></div>
+              <div class="stat-label">Gia đình tin dùng</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">4.9<span>⭐</span></div>
+              <div class="stat-label">Đánh giá</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="images/hero.png" alt="Gia đình hạnh phúc với khung ảnh" loading="eager">
+          </div>
+          <div class="hero-float-card card-1">
+            <div class="float-card-icon">🎂</div>
+            <div class="float-card-text">Sinh nhật bé</div>
+            <div class="float-card-sub">32 mẫu mới</div>
+          </div>
+          <div class="hero-float-card card-2">
+            <div class="float-card-icon">✅</div>
+            <div class="float-card-text">Thiết kế miễn phí</div>
+            <div class="float-card-sub">Tải về ngay</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEMPLATES MARQUEE ===== -->
+  <section class="templates-marquee" id="templates">
+    <div class="container">
+      <div class="marquee-header reveal">
+        <span class="section-label">🔥 Hot Templates</span>
+        <h2 class="section-title">Hàng trăm mẫu cho <span class="highlight">mọi khoảnh khắc</span></h2>
+        <p class="section-desc mx-auto">Chạm một mẫu để mở thẳng vào trang thiết kế. Có hơn 100 mẫu đang sẵn sàng. Cập nhật mẫu mới mỗi tuần.</p>
+      </div>
+    </div>
+    <div class="marquee-track" id="marqueeTrack">
+      <!-- Will be duplicated by JS for infinite scroll -->
+    </div>
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="#" class="btn btn-outline">Xem tất cả mẫu →</a>
+    </div>
+  </section>
+
+  <!-- ===== STEPS / HOW IT WORKS ===== -->
+  <section class="steps" id="cach-lam">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">📋 Hướng dẫn</span>
+        <h2 class="section-title">Chỉ 4 bước, tự tay <span class="highlight">làm xong cho con</span></h2>
+        <p class="section-desc mx-auto">Không cần biết design. Không cần cài app. Không cần đăng ký.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-number">1</div>
+          <div class="step-icon">🎯</div>
+          <h3 class="step-title">Chọn mẫu yêu thích</h3>
+          <p class="step-desc">Duyệt hàng trăm mẫu thiết kế đẹp cho sinh nhật, đầy tháng, thôi nôi...</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card reveal" style="transition-delay: 0.1s;">
+          <div class="step-number">2</div>
+          <div class="step-icon">📸</div>
+          <h3 class="step-title">Gắn ảnh con yêu</h3>
+          <p class="step-desc">Upload ảnh bé từ điện thoại, kéo thả vào khung. Dễ dàng vô cùng.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card reveal" style="transition-delay: 0.2s;">
+          <div class="step-number">3</div>
+          <div class="step-icon">✍️</div>
+          <h3 class="step-title">Viết lời yêu thương</h3>
+          <p class="step-desc">Gõ tên con, ngày sinh, lời nhắn nhủ. Mỗi khung ảnh mang tâm tư riêng.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card reveal" style="transition-delay: 0.3s;">
+          <div class="step-number">4</div>
+          <div class="step-icon">💾</div>
+          <h3 class="step-title">Tải file miễn phí</h3>
+          <p class="step-desc">File thiết kế về máy ngay. Muốn file HD hoặc in khung thì mới trả phí.</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top: 48px;">
+        <a href="#" class="btn btn-primary btn-lg reveal">🚀 Bắt đầu miễn phí</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEMPLATES GALLERY ===== -->
+  <section class="templates section" id="mau-thiet-ke">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">🖼️ Bộ sưu tập</span>
+        <h2 class="section-title">Mẫu thiết kế <span class="highlight">nổi bật nhất</span></h2>
+        <p class="section-desc mx-auto">Mỗi mẫu đều được thiết kế tỉ mỉ, phù hợp cho mọi dịp đặc biệt của bé.</p>
+      </div>
+      <div class="templates-grid">
+        <div class="template-card reveal">
+          <img src="images/templates.png" alt="Mẫu sinh nhật bé">
+          <span class="template-badge">Hot 🔥</span>
+          <div class="template-overlay">
+            <span class="template-name">Sinh nhật bé trai</span>
+            <span class="template-tag">Chủ đề: Khủng long</span>
+          </div>
+        </div>
+        <div class="template-card reveal" style="transition-delay: 0.1s;">
+          <img src="images/hero.png" alt="Mẫu đầy tháng">
+          <span class="template-badge">Mới ✨</span>
+          <div class="template-overlay">
+            <span class="template-name">Đầy tháng bé gái</span>
+            <span class="template-tag">Chủ đề: Hoa hồng</span>
+          </div>
+        </div>
+        <div class="template-card reveal" style="transition-delay: 0.2s;">
+          <img src="images/products.png" alt="Mẫu thôi nôi">
+          <div class="template-overlay">
+            <span class="template-name">Thôi nôi bé</span>
+            <span class="template-tag">Chủ đề: Gấu bông</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="products" id="san-pham">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">📦 Sản phẩm</span>
+        <h2 class="section-title">Một thiết kế, <span class="highlight">nhiều lựa chọn</span></h2>
+        <p class="section-desc mx-auto">Từ file thiết kế tải về máy đến poster in khổ lớn và khung ảnh treo tường.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="images/templates.png" alt="File thiết kế">
+            <div class="product-icon-badge">📄</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">File thiết kế</h3>
+            <p class="product-desc">Tải file về máy, chia sẻ MXH, gửi người thân ngay lập tức.</p>
+            <div class="product-price">
+              <span class="price-free">Miễn phí</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="transition-delay: 0.1s;">
+          <div class="product-image">
+            <img src="images/products.png" alt="File HD">
+            <div class="product-icon-badge">💎</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">File HD không watermark</h3>
+            <p class="product-desc">File chất lượng cao, không watermark, sẵn sàng để in ấn.</p>
+            <div class="product-price">
+              <span class="price-tag">49.000đ</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="transition-delay: 0.2s;">
+          <div class="product-image">
+            <img src="images/hero.png" alt="Poster in ảnh">
+            <div class="product-icon-badge">🖨️</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Poster in ảnh</h3>
+            <p class="product-desc">In poster khổ lớn chất lượng cao, giao tận nơi toàn quốc.</p>
+            <div class="product-price">
+              <span class="price-tag">99.000đ</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-card reveal" style="transition-delay: 0.3s;">
+          <div class="product-image">
+            <img src="images/products.png" alt="Khung ảnh">
+            <div class="product-icon-badge">🖼️</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Khung ảnh treo tường</h3>
+            <p class="product-desc">Khung ảnh cao cấp, nhiều kích thước, trang trí phòng bé.</p>
+            <div class="product-price">
+              <span class="price-tag">Từ 199.000đ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="danh-gia">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">💬 Đánh giá</span>
+        <h2 class="section-title">Sản phẩm thật đến tay <span class="highlight">hàng nghìn gia đình</span></h2>
+        <p class="section-desc mx-auto">Mỗi khung ảnh là một kỷ niệm của các bé. Cảm ơn ba mẹ đã tin tưởng và chia sẻ.</p>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span>
+          </div>
+          <p class="testimonial-text">"Thiết kế dễ cực kỳ, chỉ 2 phút là xong. Khung ảnh in ra đẹp quá, treo phòng bé ai cũng khen!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩</div>
+            <div>
+              <div class="author-name">Chị Thanh Hương</div>
+              <div class="author-loc">TP. Hồ Chí Minh</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay: 0.1s;">
+          <div class="testimonial-stars">
+            <span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span>
+          </div>
+          <p class="testimonial-text">"Lần đầu tự tay làm khung ảnh cho con, cảm giác thật ý nghĩa. Mẫu đẹp, dễ dùng, tải file nhanh."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👨</div>
+            <div>
+              <div class="author-name">Anh Minh Đức</div>
+              <div class="author-loc">Hà Nội</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay: 0.2s;">
+          <div class="testimonial-stars">
+            <span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span>
+          </div>
+          <p class="testimonial-text">"Ship nhanh, đóng gói cẩn thận. Khung ảnh chất lượng tốt hơn mong đợi. Sẽ quay lại mua thêm!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩</div>
+            <div>
+              <div class="author-name">Chị Thùy Linh</div>
+              <div class="author-loc">Đà Nẵng</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="gia">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">💰 Bảng giá</span>
+        <h2 class="section-title">Tự tay thiết kế <span class="highlight">miễn phí</span>, trả khi cần</h2>
+        <p class="section-desc mx-auto">Bạn tự tay làm, file thiết kế về máy hoàn toàn miễn phí. Chỉ trả khi cần file HD hoặc in giao tận nơi.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <div class="pricing-emoji">🎨</div>
+          <h3 class="pricing-name">Miễn phí</h3>
+          <div class="pricing-price">0<span class="currency">đ</span></div>
+          <p class="pricing-note">Mãi mãi miễn phí</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="feature-check">✓</span> Truy cập 100+ mẫu</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Tự thiết kế online</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Tải file về máy</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Watermark mờ nhẹ</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Chia sẻ MXH</div>
+          </div>
+          <a href="#" class="btn btn-outline">Bắt đầu miễn phí</a>
+        </div>
+        <div class="pricing-card popular reveal" style="transition-delay: 0.1s;">
+          <div class="pricing-emoji">💎</div>
+          <h3 class="pricing-name">File HD</h3>
+          <div class="pricing-price">49.000<span class="currency">đ</span></div>
+          <p class="pricing-note">Mỗi file thiết kế</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="feature-check">✓</span> Tất cả tính năng Miễn phí</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Không watermark</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> File chất lượng cao</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Sẵn sàng in ấn</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Hỗ trợ ưu tiên</div>
+          </div>
+          <a href="#" class="btn btn-primary">Chọn File HD</a>
+        </div>
+        <div class="pricing-card reveal" style="transition-delay: 0.2s;">
+          <div class="pricing-emoji">🖼️</div>
+          <h3 class="pricing-name">In & Giao</h3>
+          <div class="pricing-price">Từ 99k<span class="currency"></span></div>
+          <p class="pricing-note">Phí ship đồng giá toàn quốc</p>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="feature-check">✓</span> Tất cả tính năng HD</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> In ảnh chất lượng cao</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Khung ảnh cao cấp</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Giao hàng toàn quốc</div>
+            <div class="pricing-feature"><span class="feature-check">✓</span> Đổi trả 7 ngày</div>
+          </div>
+          <a href="#" class="btn btn-outline">Xem sản phẩm</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <span class="section-label" style="background: rgba(255,255,255,0.1); color: var(--primary-light);">🎉 Bắt đầu ngay</span>
+        <h2 class="cta-title">
+          Sẵn sàng thiết kế cho<br>
+          <span class="gradient-text">con yêu?</span>
+        </h2>
+        <p class="cta-desc">Chọn mẫu · Gắn ảnh con · Tải file. Không cần đăng ký. Xong trong 2 phút. File về máy ngay.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn-primary btn-lg">🎨 Tự tay thiết kế cho con</a>
+          <a href="#" class="btn btn-ghost btn-lg">📞 Liên hệ tư vấn</a>
+        </div>
+        <div class="cta-trust">
+          <div class="trust-item">
+            <span class="trust-icon">🔒</span>
+            An toàn & bảo mật
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">⚡</span>
+            Xong trong 2 phút
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">💯</span>
+            Miễn phí 100%
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">🚚</span>
+            Ship toàn quốc
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">🖼️</div>
+            FrameKids
+          </div>
+          <p class="footer-desc">Tự tay thiết kế khung ảnh cho con, nhận file miễn phí. Chọn mẫu · Gắn ảnh con · Tải file.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" title="Facebook" aria-label="Facebook">💬</a>
+            <a href="#" class="social-btn" title="Messenger" aria-label="Messenger">💌</a>
+            <a href="#" class="social-btn" title="Gọi điện" aria-label="Gọi điện">📞</a>
+            <a href="#" class="social-btn" title="Email" aria-label="Email">📧</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sản phẩm</h4>
+          <a href="#">Mẫu thiết kế</a>
+          <a href="#cach-lam">Cách làm</a>
+          <a href="#gia">Bảng giá</a>
+          <a href="#">Dự án của tôi</a>
+        </div>
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <a href="#">Câu hỏi thường gặp</a>
+          <a href="#">Hướng dẫn sử dụng</a>
+          <a href="#">Chính sách đổi trả</a>
+          <a href="#">Điều khoản sử dụng</a>
+        </div>
+        <div class="footer-col">
+          <h4>Liên hệ</h4>
+          <a href="#">Website chính</a>
+          <a href="#">Chat tư vấn</a>
+          <a href="#">Hotline</a>
+          <a href="#">Email hỗ trợ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 FrameKids. Tất cả quyền được bảo lưu.</p>
+        <div class="footer-badges">
+          <span class="footer-badge">🇻🇳 Made in Vietnam</span>
+          <span class="footer-badge">🔒 SSL Secure</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING CONTACT ===== -->
+  <div class="floating-contact">
+    <a href="#" class="float-btn zalo" title="Chat tư vấn" aria-label="Chat tư vấn">💬</a>
+    <a href="#" class="float-btn phone" title="Gọi ngay" aria-label="Gọi điện">📞</a>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Về đầu trang">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
